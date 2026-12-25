@@ -7,7 +7,7 @@
 | 星海唱片 · E 档 | 隧者装甲 · C 档 |
 | :---: | :---: |
 | ![星海唱片，普通爱弥斯](previews/record.png) | ![隧者装甲，爱弥斯机甲形态](previews/armor.png) |
-| [下载星海唱片 v1.2.0](themes/MiOS-NTM-Ameath-星海唱片.ntm?raw=true) | [下载隧者装甲 v1.2.0](themes/MiOS-NTM-Ameath-隧者装甲.ntm?raw=true) |
+| [下载星海唱片 v1.2.0](https://github.com/huoranxuanyuan/MiOS-NTM-Aemeath/releases/download/v1.2.0/MiOS-NTM-Ameath-Record.ntm) | [下载隧者装甲 v1.2.0](https://github.com/huoranxuanyuan/MiOS-NTM-Aemeath/releases/download/v1.2.0/MiOS-NTM-Ameath-Armor.ntm) |
 
 按仪表固件版本选主题。还在用 MiOS v1.6.0 的车友可以下载 [v1.1.0](https://github.com/huoranxuanyuan/MiOS-NTM-Aemeath/releases/tag/v1.1.0)，MiOS v1.5.0 对应 [v1.0.0](https://github.com/huoranxuanyuan/MiOS-NTM-Aemeath/releases/tag/v1.0.0)。
 
@@ -19,17 +19,15 @@
 | :---: | :---: |
 | ![星海唱片的氮气频谱和光翼](previews/record-nitro.png) | ![隧者装甲的冲刺光轨和面甲](previews/armor-nitro.png) |
 
-[点这里看两套动画一起跑](previews/nitro.gif)。我在自己的 Mz MIX 2025 款上试过，两套氮气动效都能触发。主题收到车机的氮气信号才会显示提示，平时拧电门加速不会触发。
+[点这里看两套动画一起跑](previews/nitro.gif)。
 
 ## 仪表和设置
 
-这版跟着 MiOS v1.6.5 把「主题管理」放到了设置首页。选中后按确认或右键打开列表。灯光还是用车上的按钮切换，主题只显示状态。
+设置首页新增「主题管理」，按确认或右键打开列表。
 
 | 设置 · 主题管理 | 功率 · 电压和电流 |
 | :---: | :---: |
 | ![主题管理入口](previews/theme-list.png) | ![功率页的实时电压和电流](previews/power.png) |
-
-顶栏跟随固件上报的灯光、TCS 和 ABS 状态。车机没有给主题提供识别 ABS 硬件的标志，不能只看图标判断车辆有没有 ABS。
 
 ## 切档和变身
 
@@ -77,7 +75,7 @@
 2. 如果正在用旧版爱弥斯，先切回内置主题。上传新文件不会自动替换正在使用的旧版。
 3. 在 miosflasher 的「主题管理」里导入，再到仪表的「主题管理」里选择想用的那一套。
 
-页面图片和动图由主题预览器渲染。MiOS v1.6.5 的新菜单入口和这次调整的指示灯显示已做离线验证。我的车没有玩家模式和胎压监测，这两项也只在预览器里看过。遇到显示问题，麻烦在 [Issues](https://github.com/huoranxuanyuan/MiOS-NTM-Aemeath/issues) 里带上车型、仪表固件版本和照片。
+页面为主题预览图，显示内容以车辆配置和仪表固件为准。
 
 ## 📌 NTM 主题制作工具与致谢
 
