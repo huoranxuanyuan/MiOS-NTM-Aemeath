@@ -2,12 +2,12 @@
 
 给自己的九号 Mz MIX 2025 款做了两套《鸣潮》仪表主题。一个把爱弥斯放进了唱片里，另一个做成了机甲驾驶舱。两套都能跟着档位换形态，右上角还有只戴墨镜的飞行雪绒。
 
-**主题 v1.2.0 · 适配仪表固件 MiOS v1.6.5**　[下载两款主题](https://github.com/huoranxuanyuan/MiOS-NTM-Aemeath/releases/tag/v1.2.0) · [更新日志](CHANGELOG.md) · [氮气加速动图](previews/nitro.gif)
+**主题 v1.2.1 · 适配仪表固件 MiOS v1.7.0**　[下载两款主题](https://github.com/huoranxuanyuan/MiOS-NTM-Aemeath/releases/tag/v1.2.1) · [更新日志](CHANGELOG.md) · [氮气加速动图](previews/nitro.gif)
 
 | 星海唱片 · E 档 | 隧者装甲 · C 档 |
 | :---: | :---: |
 | ![星海唱片，普通爱弥斯](previews/record.png) | ![隧者装甲，爱弥斯机甲形态](previews/armor.png) |
-| [下载星海唱片 v1.2.0](https://github.com/huoranxuanyuan/MiOS-NTM-Aemeath/releases/download/v1.2.0/MiOS-NTM-Ameath-Record.ntm) | [下载隧者装甲 v1.2.0](https://github.com/huoranxuanyuan/MiOS-NTM-Aemeath/releases/download/v1.2.0/MiOS-NTM-Ameath-Armor.ntm) |
+| [下载星海唱片 v1.2.1](https://github.com/huoranxuanyuan/MiOS-NTM-Aemeath/releases/download/v1.2.1/MiOS-NTM-Ameath-Record.ntm) | [下载隧者装甲 v1.2.1](https://github.com/huoranxuanyuan/MiOS-NTM-Aemeath/releases/download/v1.2.1/MiOS-NTM-Ameath-Armor.ntm) |
 
 按仪表固件版本选主题。还在用 MiOS v1.6.0 的车友可以下载 [v1.1.0](https://github.com/huoranxuanyuan/MiOS-NTM-Aemeath/releases/tag/v1.1.0)，MiOS v1.5.0 对应 [v1.0.0](https://github.com/huoranxuanyuan/MiOS-NTM-Aemeath/releases/tag/v1.0.0)。
 
@@ -81,7 +81,7 @@
 
 > **工具仓库**　[shaun071212-cell/MiOS-NTM-Theme-Design](https://github.com/shaun071212-cell/MiOS-NTM-Theme-Design) · [在线主题编辑器](https://shaun071212-cell.github.io/MiOS-NTM-Theme-Design/)
 >
-> **固件与刷写软件**　[ampm801031-ux/ninebot-tft-miui-firmware](https://github.com/ampm801031-ux/ninebot-tft-miui-firmware) · [MiOS 与 miosflasher v1.6.5 下载](https://github.com/ampm801031-ux/ninebot-tft-miui-firmware/releases/tag/v1.6.5)
+> **固件与刷写软件**　[ampm801031-ux/ninebot-tft-miui-firmware](https://github.com/ampm801031-ux/ninebot-tft-miui-firmware) · [MiOS 与 miosflasher v1.7.0 下载](https://github.com/ampm801031-ux/ninebot-tft-miui-firmware/releases/tag/v1.7.0)
 
 特别感谢 **[@shaun071212-cell](https://github.com/shaun071212-cell)（骑九号的沈）** 开发并开源 NTM 动态主题制作工具，感谢 **[@ampm801031-ux](https://github.com/ampm801031-ux)** 分享 MiOS 仪表固件和 miosflasher 刷写软件。
 

@@ -1,5 +1,11 @@
 # 更新日志
 
+## [v1.2.1](https://github.com/huoranxuanyuan/MiOS-NTM-Aemeath/releases/tag/v1.2.1) · MiOS v1.7.0
+
+- 适配 MiOS v1.7.0，仪表设置末项同步为「返回主仪表」。
+- 功率页和充电页分别显示可用的电压、电流。两项都有读数时才显示充电功率。
+- 行驶时电压、电流都读不到，功率页自动显示驱动或回收百分比，按实时功率和自适应量程计算。回收时功率条从右向左点亮。
+
 ## [v1.2.0](https://github.com/huoranxuanyuan/MiOS-NTM-Aemeath/releases/tag/v1.2.0) · MiOS v1.6.5
 
 - 适配 MiOS v1.6.5，设置首页新增「主题管理」入口。
